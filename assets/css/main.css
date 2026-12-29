@@ -1783,7 +1783,9 @@ h4.service-item-content-heading{
   color: color-mix(in srgb, var(--default-color), transparent 40%);
 }
 
-.blog-details .meta-top a {
+.blog-details .meta-top a,
+.blog-details .meta-top span,
+.blog-details .meta-top time {
   color: color-mix(in srgb, var(--default-color), transparent 40%);
   font-size: 14px;
   display: inline-block;
