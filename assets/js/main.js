@@ -158,6 +158,16 @@
   window.addEventListener("load", initSwiper);
 
   /**
+   * Email links: the address is assembled on click so it never appears in the HTML (reduces spam)
+   */
+  document.querySelectorAll('.email-link').forEach(link => {
+    link.addEventListener('click', (e) => {
+      e.preventDefault();
+      window.location.href = 'mailto:' + ['freshflowers', 'hopewellblooms.com'].join('@');
+    });
+  });
+
+  /**
    * Initiate glightbox
    */
   const glightbox = GLightbox({
